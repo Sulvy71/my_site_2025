@@ -1,0 +1,227 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.Button_1 {
+    width: 438px;
+    height: 118px;
+    background: #263238;
+    border-radius: 15px;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 54px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.logo {
+    display: flex;
+    width: 106px;
+    height: 54px;
+
+}
+
+.ew {
+    width: 772px;
+    height: 30px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #263238;
+    display: inline-block;
+
+}
+
+.button_let {
+    box-sizing: border-box;
+    position: absolute;
+    width: 220px;
+    height: 70px;
+    border: 2px solid #263238;
+    border-radius: 5px;
+    position: absolute;
+    width: 106px;
+    height: 36px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+    padding: 20px;
+}
+
+.header_menu {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+
+}
+
+.header_info {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.black {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 54px;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.h22 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+
+
+}
+
+.h33 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 80px;
+    color: #263238;
+}
+.h222 {
+    display: flex;
+    justify-content: flex-start;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+
+
+}
+.main_text2 {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+}
+.main_text22 {
+    width: 635px;
+    height: 240px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+}
+.main_2 {
+    display: flex;
+    justify-content: space-around;
+}
+.main_block_4{
+   width: 430px;
+   height: 594px; 
+}
+.main_block41{
+    width: 240px;
+    height: 50px; 
+    background: #F5F5F5;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    cursor: pointer;
+ }
+.third_screen{
+    margin-top: 50px ;
+    display: flex;
+    justify-content: space-around;
+}
+.main_button_2{
+width: 218px;
+height: 60px;
+background: #263238;
+border-radius: 5px;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+/* identical to box height */
+color: #FFFFFF;
+cursor: pointer;
+margin-top: 10px;
+}
+.main_block_2 {
+    width: 434px;
+    height: 531px;
+    background: #F5F5F5;
+    padding: 25px;
+}
+.main_4{
+    display: flex;
+    justify-content: space-around;
+}
+h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.gray {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 54px;
+    color: gray;
+}
+
+.title_ol {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.text {
+    width: 632px;
+    height: 108px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+    margin: 50px;
+}
+
+.main_info {
+    display: flex;
+    justify-content: space-around;
+}
+
+.title {
+    margin: 50px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.button {
+    margin: 50px;
+}
